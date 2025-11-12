@@ -5,32 +5,51 @@ import Image from 'next/image';
 import Head from 'next/head';
 import { DiBootstrap, DiCss3, DiHtml5, DiJavascript1, DiMongodb, DiNodejs, DiReact } from 'react-icons/di';
 import { SiC, SiExpress, SiFirebase } from 'react-icons/si';
-
+import Link from 'next/link';
 
 const About = () => {
   return (
     <>
+    
       <Head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       </Head>
     <div className={`container ${styles.container}`}>
+      
       <div class={styles.con}>
       <div className={styles.headerLeft}>
         <h1>About Me</h1>
           
-        <p>
-          <strong>Education:</strong><br />
+        <p className={styles.p1}>
+          <strong className={styles.s1}>Education:</strong><br />
           <br/>
-          Bachelor of Technology, Electronics and Communication Engineering (2019 - 2023), Siddharth Institute of Engineering & Technology College, Puttur, India<br/>
-          Intermediate - Mathematics & Science (2017 - 2019), Sri Chaitanya Junior College, Tirupati, India
+          M.Tech in Electronics and Communication Engineering
+Vemu Institute of Technology, Chittoor — CGPA: 8.5 (Pursuing, Expected Apr 2026)
+<br/>
+<br/>
+B.Tech in Electronics and Communication Engineering
+Siddharth Institute of Engineering and Technology — CGPA: 8.88 (2023)
+<br/><br/>
+Intermediate
+Sri Chaitanya Junior College — CGPA: 7.54 (2019)
+<br/>
+<br/>
+SSC
+Sri Chaitanya Children’s Academy — CGPA: 8.3 (2017)
+           <br/>
+         
         </p><br />
         
-        <p>
-          <strong>Technical Skills:</strong><br/><br />
-          Programming Languages: CORE Java, MERN Stack<br/><br />
-          Database Technologies: SQL<br/><br />
-          Web Technologies: HTML, CSS, JavaScript, Bootstrap<br/><br />
-          Tools: Arduino IDE, Embedded C
+        <p className={styles.p2}>
+          <strong className={styles.s2}>Technical Skills:</strong><br/><br />
+         <h4 className={styles.hh1}> Production & Process Management:</h4>
+UPH & Yield Monitoring | Material Handling | 5S Implementation | Process Optimization | Assembly & Packing Operations<br/><br />
+<h4 className={styles.hh1}> Software & Tools:</h4>
+MS Excel | MS Word | MS PowerPoint |  Production Monitoring Systems<br/><br />
+<h4 className={styles.hh1}> Programming & Web Skills:</h4>
+HTML | CSS | Full Stack Development (Tap Academy Certified)<br/><br />
+<h4 className={styles.hh1}> Other Skills:</h4>
+Team Leadership | Problem Solving | Communication | Continuous Improvement
         </p><br />
         
         <div>
@@ -49,9 +68,11 @@ const About = () => {
         </div>
       </div>
 
+    
       <div className={styles.circularImageContainer}>
       <header className={styles.b}>
-      <Image src="/akhila/image1.png" alt="Header Image"    width={100} height={100} className={styles.img1} />
+      <Image src="/akhila/photo.jpeg" alt="Header Image"    width={100} height={100} className={styles.img1} />
+    
     </header>
       </div>
 <div className={styles.back}>
@@ -174,29 +195,43 @@ const About = () => {
           {/* Project 4 */}
           <div className="col-md-6 col-lg-4" data-aos="fade-up" data-aos-duration="4000">
             <div className={styles.card}>
-              <h2 className={styles.head}>GOOGLE AUTHENTICATION INTEGRATION</h2>
-              <p className={styles.Des4}>Integrate Google Authentication</p>
-              <p className={styles.Des5}>for secure user login Project</p>
-              <div className={styles.iconContainer}>
-                <span className={styles.icon}><DiReact /></span>
-                <span className={styles.icon}><SiFirebase /></span>
-                <span className={styles.icon}><DiJavascript1 /></span>
-              </div>
+              <h2 className={styles.head}>A246C APPLE PRODUCT</h2>
+             
+              <p className={styles.Des5}>Production targets (UPH & yield)
+</p>
+<p className={styles.Des5}>
+* Process compliance & material flow</p>
+<p className={styles.Des5}>
+* Team supervision & training</p>
+<p className={styles.Des5}>
+* NPI support & quality monitoring</p>
+              <p className={styles.Des5}>* 5S & downtime reduction</p>
+             
               {/* Static image */}
               <Image
-                src='/akhila/project4.png'
-                alt='Google Authentication Integration'
+                src='/akhila/project44.png'
+                alt='APPLE PRODUCT'
                 className={styles.cardImage}
                 width={100} height={100} 
               />
             </div>
           </div>
+          
         </div>
       </div>
     </div>
       </div>
-  
+    <div className={styles.lin}>
+    <div className={styles.links}>
+              <Link href="/about">About</Link>
+              <Link href="/portfolio">Portfolio</Link>
+              <Link href="/contact">Contact</Link>
+            </div>
+            <p className={styles.copyright}>
+              &copy; {new Date().getFullYear()} Potha Akhila. All rights reserved.
+            </p>
 
+    </div>
     </div>
     </>
   );

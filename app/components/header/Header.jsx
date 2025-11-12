@@ -18,13 +18,13 @@ import { MdOutlineEmail } from 'react-icons/md';
 import SectionHeader from '../section-header/SectionHeader';
 
 const Header = () => {
-  const [role, setRole] = useState('Web Developer');
+  const [role, setRole] = useState('JUNIOR ENGINEER');
  
 
   useEffect(() => {
     AOS.init();
 
-    const roles = ['Web Developer', 'Front End Developer', 'Back End Developer'];
+    const roles = ['PRODUCTION GET', 'PRODUCTION LINE LEADER', 'JUNIOR ENGINEER'];
     let roleIndex = 0;
     const timer = setInterval(() => {
       roleIndex = (roleIndex + 1) % roles.length;
@@ -49,14 +49,14 @@ const Header = () => {
 
    <div className={styles.container}>
         <div className={`col-md-7 ${styles.mainsectioncon}`} data-aos="fade-up" data-aos-duration="2000">
-       <h1 className={styles.head}>Hi, Im Potha Akhila</h1>
+       <h1 className={styles.head}>Hi, Im P Akhila</h1>
           <div data-aos="zoom-in" data-aos-duration="2000" className={styles.h3}>
             <h3 className="ml-[3rem] text-[2.2rem] font-[700]">
               <span className="text-[#78b6e6]">{role}</span>
             </h3>
           </div>
           <div data-aos="fade-up" data-aos-duration="2000">
-            <p className={styles.para}>Having completed my degree in Electronics and Communication Engineering,<br /> I am now applying my skills and knowledge at Synery Universal Company</p>
+            <p className={styles.para}>Having completed my degree in Electronics and Communication Engineering,<br /> I am now applying my skills and knowledge at Foxlink India Electric pvt ltd.</p>
           </div>
           <div className={styles.icons}>
             <div data-aos="fade-up" data-aos-duration="2000">
@@ -86,7 +86,7 @@ const Header = () => {
           </div>
           <div className={styles.buttons} data-aos="fade-up" data-aos-duration="2000">
             <button className={styles.btn} data-aos="fade-up" data-aos-duration="1000">
-              <a className="btn ml-[4rem] my-[1rem] hover:shadow-none" href="/akhila/resume.pdf">Download CV</a>
+              <a className="btn ml-[4rem] my-[1rem] hover:shadow-none" href="/akhila/resume_foxlink.pdf">Download Resume</a>
             </button>
             
             <button className={styles.btn} data-aos="fade-up" data-aos-duration="2000">

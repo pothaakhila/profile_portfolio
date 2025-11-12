@@ -29,8 +29,10 @@
     font-weight: 900;
     color: transparent;
     text-decoration: none; /* Ensure the logo doesn't have underline */
-    -webkit-text-stroke:0.5px orange;
+    -webkit-text-stroke:0.5px rgb(3, 122, 242);
     animation: back 20s linear infinite;
+  
+
   }
   @keyframes back{
     100%{
@@ -147,7 +149,7 @@ opacity: 1;
     }
   }
   .navScrolled {
-    background-color: rgba(195, 35, 35, 0.8); /* Change to your desired color */
+    background-color: rgba(237, 16, 16, 0.8); /* Change to your desired color */
   }
  
 
@@ -175,10 +177,10 @@ opacity: 1;
   
   /* Dark mode styles */
   .dark {
-    background-color: #cd96c0;
+    background-color: #a799a3;
     --text-color: #ffffff;
-    --link-color: #ffffff;
-    --link-active-color: #bb86fc;
+    --link-color: #cdf156;
+    --link-active-color: #57534b;
   }
   
 
