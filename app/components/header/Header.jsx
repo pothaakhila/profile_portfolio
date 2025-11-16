@@ -101,7 +101,7 @@ const Header = () => {
      
         <div className={styles.certificate1}  data-aos="zoom-in">
           <h2>Java Full Stack Development</h2>
-          <p>Completed course from Tap Academy between October 2023 and March 2024.</p>
+          <p>Completed course from Tap Academy-October 2023 and March 2024.</p>
         </div>
         <div className={styles.certificate2}  data-aos="zoom-in">
           <h2>Industrial IOT 4.0 (NPTEL)</h2>

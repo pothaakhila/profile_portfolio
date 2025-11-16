@@ -431,7 +431,8 @@
     
     position: relative;
     top:60px;
-    height: 175vh !important;
+    height: 170vh !important;
+
    }
 
 .proj{
@@ -512,6 +513,7 @@ left: 10px !important;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+   
   }
   
   .card {
@@ -623,9 +625,9 @@ left:19% ;
 .project{
   background: rgba(35, 35, 36, 0.7);
   position: relative;
-  bottom: 100px !important;
-  width: 200vw;
-  height: 310vh;
+  bottom: 10px !important;
+  width: 180vw;
+  height:285vh;
 }
 .proj{
   
