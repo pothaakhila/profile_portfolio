@@ -222,7 +222,7 @@ Team Leadership | Problem Solving | Communication | Continuous Improvement
     </div>
       </div>
     <div className={styles.lin}>
-    <div className={styles.links}>
+    <div className={styles.linkss}>
               <Link href="/about">About</Link>
               <Link href="/portfolio">Portfolio</Link>
               <Link href="/contact">Contact</Link>
