@@ -86,7 +86,7 @@ const Header = () => {
           </div>
           <div className={styles.buttons} data-aos="fade-up" data-aos-duration="2000">
             <button className={styles.btn} data-aos="fade-up" data-aos-duration="1000">
-              <a className="btn ml-[4rem] my-[1rem] hover:shadow-none" href="/akhila/resume_foxlink.pdf">Download Resume</a>
+              <a className="btn ml-[4rem] my-[1rem] hover:shadow-none" href="/akhila/resume_profiles.pdf">Download Resume</a>
             </button>
             
             <button className={styles.btn} data-aos="fade-up" data-aos-duration="2000">
